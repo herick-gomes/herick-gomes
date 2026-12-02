@@ -1,104 +1,57 @@
-# Hi, I'm Herick Gomes 👋
+# Hi, I'm Herick Gomes
 
-### Front-End Developer | React, TypeScript & JavaScript
+## Full-Stack Developer | React, TypeScript & Python
 
-I build responsive and interactive web applications with a focus on clean interfaces, maintainable code and practical user experiences.
+I build responsive web applications, REST APIs and database-backed systems, with a focus on maintainable code, reliable business logic and practical user experiences.
 
-My current work is focused on modern front-end development using React, TypeScript, Redux Toolkit, API integration, automated testing and responsive design.
+I'm available for freelance projects involving React, Python, API integrations and full-stack development.
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux Toolkit" />
-  <img src="https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white" alt="Cypress" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
+## Featured projects
 
----
+### Efood — Full-Stack Food Delivery
 
-## Tech Stack
+A responsive restaurant catalog and simulated checkout built with React, TypeScript, Django REST Framework and PostgreSQL. Includes authentication, cart management, transactional inventory and duplicate-order prevention.
 
-**Front-End**
+[Live demo](https://efood-kappa-three.vercel.app/) · [Case study](https://github.com/herick-gomes/Efood/blob/main/docs/CASE_STUDY.md) · [Frontend](https://github.com/herick-gomes/Efood) · [Backend](https://github.com/herick-gomes/efood-api)
 
-`React` · `TypeScript` · `JavaScript` · `HTML5` · `CSS3` · `Styled Components`
+### Booking — Appointment Scheduling
 
-**State & Data**
+A full-stack scheduling application with a responsive customer interface, business-owner dashboard, availability management and database-level protection against overlapping appointments. Built with React, TypeScript, FastAPI, PostgreSQL and Redis.
 
-`Redux Toolkit` · `React Redux` · `REST APIs` · `LocalStorage`
+[Repository](https://github.com/herick-gomes/booking-api) · [Case study](https://github.com/herick-gomes/booking-api/blob/main/docs/portfolio-case-study-en.md)
 
-**Testing & Workflow**
+Validated locally and in CI; no public live deployment is currently available.
 
-`Cypress` · `GitHub Actions` · `Git` · `GitHub`
+### Contact Manager
 
-**Additional Experience**
+A responsive React application with search, validation, duplicate protection, local persistence and Cypress end-to-end tests.
 
-`Sass` · `LESS` · `Gulp` · `Responsive Web Design`
+[Repository](https://github.com/herick-gomes/lista-contatos) · [Live demo](https://lista-contatos-silk.vercel.app)
 
----
+### Pixel Kingdom
 
-## Featured Projects
+An original fantasy-themed streaming landing page featuring responsive layouts, custom CSS artwork and interactive sections.
 
-### 🍔 Efood
+[Repository](https://github.com/herick-gomes/pixel-kingdom) · [Live demo](https://pixel-kingdom-gamma.vercel.app)
 
-A modern food delivery e-commerce application built with React, TypeScript and Redux Toolkit.
+## Technical skills
 
-Features include product browsing, cart management, checkout flows and REST API integration.
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, TypeScript, JavaScript, Redux Toolkit, HTML, CSS, Styled Components, Sass |
+| Backend | Python, Django, Django REST Framework, FastAPI, REST APIs |
+| Data | PostgreSQL, SQLAlchemy, Redis |
+| Testing | Pytest, Cypress, Playwright |
+| Tooling | Git, GitHub Actions, Docker, Vercel |
 
-**Tech:** React · TypeScript · Redux Toolkit · REST API · Styled Components
+## How I can help
 
-[View Repository](https://github.com/herick-gomes/Efood) · [Live Demo](https://efood-kappa-three.vercel.app)
+- Build responsive interfaces and React applications.
+- Develop Python REST APIs and database-backed features.
+- Integrate frontend applications with existing APIs.
+- Implement authentication, forms, validation and business workflows.
+- Add automated tests and improve existing applications.
 
----
+The featured work consists of independent learning and portfolio projects, not commissioned client work. Efood uses simulated payments and Booking uses fictional data.
 
-### 👥 Contact Manager
-
-[![CI](https://github.com/herick-gomes/lista-contatos/actions/workflows/ci.yml/badge.svg)](https://github.com/herick-gomes/lista-contatos/actions/workflows/ci.yml)
-
-A responsive contact management application featuring search, validation, duplicate protection, local persistence and automated testing.
-
-The project includes a Cypress end-to-end test suite and a GitHub Actions CI pipeline that automatically validates the production build and core user journeys.
-
-**Tech:** React · TypeScript · Redux Toolkit · Cypress · GitHub Actions · Styled Components
-
-[View Repository](https://github.com/herick-gomes/lista-contatos) · [Live Demo](https://lista-contatos-silk.vercel.app)
-
----
-
-### 🏰 Pixel Kingdom
-
-A fantasy-themed streaming landing page designed as an original portfolio project.
-
-The interface features responsive layouts, custom CSS artwork, interactive sections and a visual identity inspired by classic 16-bit and 32-bit games.
-
-**Tech:** HTML5 · SCSS · JavaScript · Gulp · Responsive Design
-
-[View Repository](https://github.com/herick-gomes/pixel-kingdom) · [Live Demo](https://pixel-kingdom-gamma.vercel.app)
-
----
-
-## What I Focus On
-
-- Building responsive web applications
-- Creating reusable React components
-- Managing application state with Redux Toolkit
-- Integrating REST APIs
-- Form validation and data normalization
-- Improving user experience and interface design
-- End-to-end testing with Cypress
-- Continuous integration with GitHub Actions
-- Writing maintainable and organized front-end code
-
----
-
-## Currently
-
-I'm continuing to expand my experience in full-stack development while building production-style projects and working toward international freelance opportunities.
-
----
-
-## Let's Connect
-
-I'm open to freelance opportunities involving front-end development, React, TypeScript and modern web applications.
-
-You can explore my repositories here on GitHub and check the live versions of my featured projects above.
+Open to remote freelance opportunities and collaboration.
