@@ -20,7 +20,7 @@ A full-stack scheduling application with a responsive customer interface, busine
 
 [Repository](https://github.com/herick-gomes/booking-api) · [Case study](https://github.com/herick-gomes/booking-api/blob/main/docs/portfolio-case-study-en.md)
 
-Validated locally and in CI; no public live deployment is currently available.
+[Live demo](https://booking-portfolio-demo-gsy8.onrender.com/) · Free showcase; initial load may be slow. Background reminders are demonstrated locally and in CI.
 
 ### Contact Manager
 
