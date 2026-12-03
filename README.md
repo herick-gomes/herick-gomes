@@ -10,9 +10,13 @@ I'm currently building my portfolio, deepening my full-stack skills, and looking
 
 ## Things I've built
 
-Here are a few projects I've enjoyed developing. Each one has a live demo in English, Brazilian Portuguese, and Spanish.
+Here are a few projects I've enjoyed developing. Each one has a live demo with English, Brazilian Portuguese, and Spanish interface options.
+
+[View the complete screenshot gallery — desktop, mobile and additional screens](PORTFOLIO.md).
 
 ### Rota — A clearer picture of a driver's earnings
+
+[![Driver earnings dashboard](assets/portfolio/rota-desktop.jpg)](assets/portfolio/rota-desktop.jpg)
 
 This one is particularly close to me. As a driver, I know how easy it is to see what you've earned and how much harder it is to understand what's actually left after expenses. I built Rota to make that clearer, with work logs, expense tracking, vehicle costs, financial reports, and CSV exports.
 
@@ -24,6 +28,8 @@ This one is particularly close to me. As a driver, I know how easy it is to see 
 
 ### Efood — From a frontend exercise to a full-stack application
 
+[![Restaurant catalog](assets/portfolio/efood-desktop.jpg)](assets/portfolio/efood-desktop.jpg)
+
 I took an existing restaurant interface from my studies and built my own API for it. The result includes a responsive menu, shopping cart, JWT authentication, simulated checkout, and transactional inventory updates. I especially enjoyed working on the logic that prevents duplicate orders.
 
 **React · TypeScript · Redux Toolkit · Django REST Framework · PostgreSQL**
@@ -33,6 +39,8 @@ I took an existing restaurant interface from my studies and built my own API for
 *Orders are simulated. No real payments or deliveries.*
 
 ### Booking — Making appointment scheduling more reliable
+
+[![Appointment scheduling interface](assets/portfolio/booking-desktop.jpg)](assets/portfolio/booking-desktop.jpg)
 
 I wanted to build a booking system that goes beyond a calendar interface. It includes customer reservations, availability management, an owner dashboard, and protection against overlapping appointments.
 
@@ -44,6 +52,8 @@ I wanted to build a booking system that goes beyond a calendar interface. It inc
 
 ### Contact Manager — Keeping the everyday things simple
 
+[![Contact management dashboard](assets/portfolio/contacts-desktop.jpg)](assets/portfolio/contacts-desktop.jpg)
+
 A small, responsive contact manager focused on doing the essentials well: creating, editing, searching, validating, and saving contacts. It also gave me a chance to explore Redux and automated browser testing in more depth.
 
 **React · TypeScript · Redux Toolkit · Cypress**
@@ -53,6 +63,8 @@ A small, responsive contact manager focused on doing the essentials well: creati
 *Contacts are stored locally in the browser.*
 
 ### Pixel Kingdom — A little creativity with code
+
+[![Fantasy streaming landing page](assets/portfolio/pixel-desktop.jpg)](assets/portfolio/pixel-desktop.jpg)
 
 I've always enjoyed games, so I turned a streaming-interface exercise into an original fantasy world inspired by classic 16-bit adventures. The scenery is built with CSS, with interactive previews, keyboard navigation, and a responsive layout.
 
